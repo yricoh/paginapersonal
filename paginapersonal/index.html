@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nombre del Proyecto o Marca | Plantilla Web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <nav class="barra-navegacion">
+            <a href="#inicio" class="marca-logo">
+                <span class="marca-isotipo">M</span>
+                <span>Marca / Nombre</span>
+            </a>
+
+            <button class="btn-menu-movil" id="btnMenuMovil" aria-label="Abrir menú de navegación">
+                &#9776;
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#portafolio">Portafolio</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+
+                <button class="btn-alternar-modal" id="btnTema" aria-label="Cambiar tema claro u oscuro">
+                    Modo oscuro
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCIÓN DE BIENVENIDA -->
+        <section id="inicio" class="bienvenida">
+            <div class="bienvenida-contenedor">
+                <span class="bienvenida-atencion">Etiqueta destacada o propuesta inicial</span>
+                <h1>Título principal de tu propuesta con <span>palabra clave</span></h1>
+                <p>
+                    Escribe aquí una breve presentación de lo que haces, a quién ayudas y qué valor aporta tu proyecto o servicio. Sustituye este texto por tu mensaje principal.
+                </p>
+                <div class="btn-grupo">
+                    <a href="#contacto" class="btn btn-principal">Llamada a la acción principal</a>
+                    <a href="#portafolio" class="btn btn-destacar">Ver proyectos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SOBRE MÍ / QUIÉNES SOMOS -->
+        <section id="sobre-mi">
+            <h2 class="estilo-titulos">Sobre <span>mí</span></h2>
+
+            <div class="acerca-de-mi-minimal">
+                <aside class="acerca-perfil-tarjeta">
+                    <div class="acerca-logo-contenedor">
+                        <img src="ruta-imagen-perfil.jpg" alt="Fotografía o logotipo de perfil" class="acerca-logo-img">
+                    </div>
+                    <p class="perfil-nombre">Nombre y Apellidos / Marca</p>
+                    <p class="perfil-subtitulo">Rol principal o especialidad</p>
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-linkedin-minimal">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+                        </svg>
+                        <span>Perfil profesional</span>
+                    </a>
+                </aside>
+
+                <div class="texto-acerca-de-mi">
+                    <h3>Subtítulo o enfoque de trabajo</h3>
+                    <p>
+                        Redacta aquí el primer párrafo de presentación: tu trayectoria, forma de trabajar o el origen de tu proyecto. Mantén un tono claro y directo para tus visitantes.
+                    </p>
+                    <p>
+                        Añade aquí un segundo párrafo con detalles complementarios, metodología o valores clave que diferencian tu trabajo.
+                    </p>
+
+                    <div class="mi-pildora">
+                        <span class="mi-acento">Competencia 1</span>
+                        <span class="mi-acento">Competencia 2</span>
+                        <span class="mi-acento">Competencia 3</span>
+                        <span class="mi-acento">Competencia 4</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE SERVICIOS -->
+        <section id="servicios">
+            <h2 class="estilo-titulos">Servicios <span>disponibles</span></h2>
+
+            <div class="ofrezco-rejilla">
+                <article class="ofrezco-tarjeta">
+                    <h3>Servicio o línea 01</h3>
+                    <p>Describe brevemente en qué consiste este servicio y qué problema resuelve para el cliente.</p>
+                    <ul class="ofrezco-lista">
+                        <li>Característica o entregable uno</li>
+                        <li>Característica o entregable dos</li>
+                        <li>Característica o entregable tres</li>
+                    </ul>
+                </article>
+
+                <article class="ofrezco-tarjeta">
+                    <h3>Servicio o línea 02</h3>
+                    <p>Describe brevemente en qué consiste este segundo servicio o formato de colaboración.</p>
+                    <ul class="ofrezco-lista">
+                        <li>Característica o entregable uno</li>
+                        <li>Característica o entregable dos</li>
+                        <li>Característica o entregable tres</li>
+                    </ul>
+                </article>
+
+                <article class="ofrezco-tarjeta">
+                    <h3>Servicio o línea 03</h3>
+                    <p>Describe brevemente en qué consiste este tercer servicio o modalidad de acompañamiento.</p>
+                    <ul class="ofrezco-lista">
+                        <li>Característica o entregable uno</li>
+                        <li>Característica o entregable dos</li>
+                        <li>Característica o entregable tres</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE PORTAFOLIO -->
+        <section id="portafolio">
+            <h2 class="estilo-titulos">Portafolio y <span>proyectos</span></h2>
+
+            <div class="contener-portafolio">
+                <div class="contenedor-carrusel">
+                    <div class="carrusel-desplazar" id="carruselDesplazar">
+                        <article class="carrusel-tarjeta">
+                            <h4>Proyecto o caso de éxito 01</h4>
+                            <p>
+                                Resume el objetivo del proyecto, cómo se desarrolló y qué resultado se obtuvo. Sustituye este contenido por un caso real o ejemplo de muestra.
+                            </p>
+                            <a href="#contacto" class="btn-tarjeta">Solicitar información</a>
+                        </article>
+
+                        <article class="carrusel-tarjeta">
+                            <h4>Proyecto o caso de éxito 02</h4>
+                            <p>
+                                Resume el segundo proyecto destacado, las herramientas o metodología empleadas y el impacto logrado.
+                            </p>
+                            <a href="#contacto" class="btn-tarjeta">Solicitar información</a>
+                        </article>
+
+                        <article class="carrusel-tarjeta">
+                            <h4>Proyecto o caso de éxito 03</h4>
+                            <p>
+                                Resume el tercer proyecto o iniciativa relevante para mostrar variedad en tu catálogo de trabajos.
+                            </p>
+                            <a href="#contacto" class="btn-tarjeta">Solicitar información</a>
+                        </article>
+                    </div>
+
+                    <button class="carrusel-btn anterior-btn" id="btnAnterior" aria-label="Proyecto anterior">&#10094;</button>
+                    <button class="carrusel-btn siguiente-btn" id="btnSiguiente" aria-label="Proyecto siguiente">&#10095;</button>
+                </div>
+
+                <div class="carrusel-indicadores" id="indicadoresCarrusel">
+                    <span class="indicadores active" data-index="0"></span>
+                    <span class="indicadores" data-index="1"></span>
+                    <span class="indicadores" data-index="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE CONTACTO -->
+        <section id="contacto">
+            <h2 class="estilo-titulos"><span>Contacto</span></h2>
+
+            <div class="contacto-contenedor">
+                <form id="formularioContacto">
+                    <div class="formulario-grupo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellidos" required>
+                    </div>
+
+                    <div class="formulario-grupo">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+                    </div>
+
+                    <div class="formulario-grupo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Cuéntame en qué te puedo ayudar..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-principal">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Alternar modo claro / oscuro
+        const btnTema = document.getElementById('btnTema');
+        const htmlEl = document.documentElement;
+
+        if (btnTema) {
+            btnTema.addEventListener('click', () => {
+                const esOscuro = htmlEl.getAttribute('data-theme') === 'dark';
+                const nuevoTema = esOscuro ? 'light' : 'dark';
+                htmlEl.setAttribute('data-theme', nuevoTema);
+                btnTema.textContent = nuevoTema === 'dark' ? 'Modo claro' : 'Modo oscuro';
+            });
+        }
+
+        // Menú móvil
+        const btnMenuMovil = document.getElementById('btnMenuMovil');
+        const navMenu = document.getElementById('navMenu');
+
+        if (btnMenuMovil && navMenu) {
+            btnMenuMovil.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+
+            navMenu.querySelectorAll('a').forEach(enlace => {
+                enlace.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                });
+            });
+        }
+
+        // Carrusel de portafolio
+        const pista = document.getElementById('carruselDesplazar');
+        const tarjetas = pista ? pista.querySelectorAll('.carrusel-tarjeta') : [];
+        const btnAnterior = document.getElementById('btnAnterior');
+        const btnSiguiente = document.getElementById('btnSiguiente');
+        const indicadores = document.querySelectorAll('#indicadoresCarrusel .indicadores');
+        let indiceActual = 0;
+
+        function actualizarCarrusel(nuevoIndice) {
+            if (!pista || tarjetas.length === 0) return;
+            indiceActual = (nuevoIndice + tarjetas.length) % tarjetas.length;
+            pista.style.transform = `translateX(-${indiceActual * 100}%)`;
+
+            indicadores.forEach((punto, idx) => {
+                punto.classList.toggle('active', idx === indiceActual);
+            });
+        }
+
+        if (btnAnterior) {
+            btnAnterior.addEventListener('click', () => actualizarCarrusel(indiceActual - 1));
+        }
+
+        if (btnSiguiente) {
+            btnSiguiente.addEventListener('click', () => actualizarCarrusel(indiceActual + 1));
+        }
+
+        indicadores.forEach((punto, idx) => {
+            punto.addEventListener('click', () => actualizarCarrusel(idx));
+        });
+    </script>
+</body>
+</html>
